@@ -45,5 +45,4 @@ I build practical AI systems that turn messy workflows into usable products: age
 ## Contact
 
 - GitHub: [varindersingh83](https://github.com/varindersingh83)
-- LinkedIn: Add your preferred LinkedIn URL
-- Email: Add your preferred professional email
+- Email: varinder83singh@gmail.com
